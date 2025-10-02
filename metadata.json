@@ -1,0 +1,5 @@
+{
+  "name": "QR Code Generator",
+  "description": "A modern web application to generate QR codes for URLs, text, and contact information. Users can easily create and download high-quality QR codes for various purposes.",
+  "requestFramePermissions": []
+}
